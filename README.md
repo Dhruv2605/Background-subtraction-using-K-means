@@ -1,6 +1,6 @@
 # Introduction to Machine Learning: Video Analysis & Processing
 
-This repository contains the implementation of the first assignment for the Introduction to Machine Learning course at IIT Delhi. It explores fundamental unsupervised learning techniques applied to video processing and computer vision tasks.
+This repository contains the implementation of the assignment for the Introduction to Machine Learning course at IIT Delhi. It explores fundamental unsupervised learning techniques applied to video processing and computer vision tasks.
 
 ## Project Structure
 The project is implemented in a Jupyter Notebook (`Assignment_1_Combined.ipynb`) and is divided into three main logical parts:
