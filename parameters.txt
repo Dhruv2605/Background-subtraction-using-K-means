@@ -1,0 +1,38 @@
+Part-1:
+
+1. Without Summarization (Full Video)
+   - More frames → Higher variations in background.
+   - Slower but more accurate background modeling.
+
+2. With Summarization (Key Frames Only)
+   - Fewer frames → Less variation in background.
+   - Faster processing, but small changes may be missed.
+
+Tuned Parameters:
+- PCA frame count = 17
+- Frame Rate Reduction = Every 10th frame for analysis.
+
+Observations:
+- Summarized video has a cleaner foreground mask but may miss minor movements.
+- Full video captures more variations but is computationally expensive.
+
+
+Part-2:
+
+Number of Gaussian Components: K = 3
+Learning Rate: alpha = 0.01
+Variance Threshold for Foreground Detection: 6.25
+Initial Variance= 500
+Frame Rate Of Output Video = 29.9 FPS
+Initial Weights = 1/3(Number of Gaussians)
+Foreground Extraction: Based on pixel deviation from all Gaussian models
+Background Model: Running mean of the dominant Gaussian distribution per pixel
+
+Part-3:
+
+Number of Gaussian Components: K = 3
+Learning Rate: Alpha = 0.1
+Initial Variance = 500
+Initial Weights = 1/3(Number of Gaussians)
+Frame Rate Of Output Video = 10 FPS
+
